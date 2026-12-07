@@ -39,16 +39,28 @@ test('runtime promotion grants authority without rewriting candidate release evi
   await page.goto('./', { waitUntil: 'domcontentloaded' });
   await page.waitForFunction(() => Boolean(window.R4b1tCorpusAuthority));
 
-  const result = await page.evaluate(async () => {
-    const loaded = await window.R4b1tCorpusAuthority.loadActive();
-    return {
-      active: window.R4b1tCorpusAuthority.active(),
-      candidate: window.R4b1tCorpusAuthority.candidate(),
-      promotion: window.R4b1tCorpusAuthority.promotion(),
-      revision: loaded.revision,
-      count: loaded.urls.length,
-    };
+  // Keep the async result in the page instead of returning a pending promise to CDP.
+  await page.evaluate(() => {
+    window.__corpusShadowResult = { status: 'pending' };
+    window.R4b1tCorpusAuthority.loadActive().then(loaded => {
+      window.__corpusShadowResult = {
+        status: 'fulfilled',
+        active: window.R4b1tCorpusAuthority.active(),
+        candidate: window.R4b1tCorpusAuthority.candidate(),
+        promotion: window.R4b1tCorpusAuthority.promotion(),
+        revision: loaded.revision,
+        count: loaded.urls.length,
+      };
+    }).catch(error => {
+      window.__corpusShadowResult = {
+        status: 'rejected',
+        error: String(error && (error.stack || error.message) || error),
+      };
+    });
   });
+  await page.waitForFunction(() => window.__corpusShadowResult.status !== 'pending');
+  const result = await page.evaluate(() => window.__corpusShadowResult);
+  if (result.status === 'rejected') throw new Error(result.error);
 
   expect(result.active.id).toBe('experience-candidate-v0.4');
   expect(result.active.selectionAuthority).toBe(true);
