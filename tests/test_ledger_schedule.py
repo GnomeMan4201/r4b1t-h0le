@@ -40,6 +40,40 @@ class ScheduleTests(unittest.TestCase):
         from corpus.ledger.consumers.probe_windows import verify_window
         with self.assertRaises(ValueError): verify_window(before,bad,[],{})
 
+    def test_invalid_final_url_is_failed_observation_not_failed_daily_window(self):
+        from unittest.mock import Mock, patch
+        from corpus.ledger.consumers.head_probe import observe
+        from corpus.ledger.consumers.probe_windows import build_window, proposals, DAILY_FILES
+        from corpus.ledger.consumers.schedule import DAILY, policy
+        from corpus.ledger.schema.serialization import sorted_collection
+        from corpus.ledger.schema.events import validate_payload
+        from tests.test_ledger_probe_windows import RID, T
+        projected = replay(reference())
+        manifest = {'schema':'r4b1t-shadow-producer-manifest-v1','name':'shadow-head','version':'r4b1t-shadow-head-v1','files':sorted_collection([{'path':p,'digest':'sha256:'+'0'*64} for p in DAILY_FILES])}
+        for final in ('https://example.org/a b', 'https://user@example.org/', 'https://example.org:99999/', 'ftp://example.org/', ''):
+            with self.subTest(final=final):
+                response = Mock(status_code=200, headers={'Content-Type':'text/html'})
+                with patch('corpus.ledger.consumers.head_probe.request', return_value=(response, final)):
+                    row = observe(RID, 'https://example.org/', Mock(), Mock(), clock=lambda:T)
+                response.close.assert_called_once()
+                self.assertEqual(row['payload']['reason'], 'InvalidFinalURL')
+                self.assertEqual(row['payload']['observed_url'], 'https://example.org/')
+                self.assertEqual(row['payload']['started_at'], T)
+                self.assertEqual(row['payload']['finished_at'], T)
+                self.assertFalse({'status','final_url','headers_digest'} & row['payload'].keys())
+                window = build_window(projected, [row], manifest, policy_version=DAILY, emission_policy=policy())
+                self.assertEqual([p['type'] for p in proposals(window)], ['PROBE_FAILED','PROBE_HEARTBEAT'])
+                with self.assertRaises(ValueError):
+                    validate_payload('PROBE_FAILED', dict(row['payload'], final_url=final))
+        response = Mock(status_code=200, headers={'Content-Type':'text/html'})
+        with patch('corpus.ledger.consumers.head_probe.request', return_value=(response, 'https://example.org/a%20b')):
+            row = observe(RID, 'https://example.org/', Mock(), Mock(), clock=lambda:T)
+        response.close.assert_called_once()
+        self.assertEqual(row['payload']['status'], 200)
+        self.assertEqual(row['payload']['final_url'], 'https://example.org/a%20b')
+        self.assertNotIn('reason', row['payload'])
+        self.assertEqual([p['type'] for p in proposals(build_window(projected, [row], manifest, policy_version=DAILY, emission_policy=policy()))], ['PROBE_SUCCEEDED','PROBE_HEARTBEAT'])
+
     def test_cold_sequencer_restore_preserves_exact_order_and_refuses_reset(self):
         import tempfile
         from pathlib import Path
