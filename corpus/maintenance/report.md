@@ -1,10 +1,10 @@
 # Daily corpus maintenance
 
-Generated: 2026-10-29T17:26:45.181627+00:00
+Generated: 2026-12-24T17:45:51.466616+00:00
 
-Checked 1000 of 7033 active URLs: 988 reachable, 0 missing, 12 indeterminate; 205 redirected.
+Checked 1000 of 7033 active URLs: 1000 reachable, 0 missing, 0 indeterminate; 66 redirected.
 
-381 unreviewed discoveries; 0 retirement candidates; 0 quarantined candidates.
+717 unreviewed discoveries; 18 retirement candidates; 8 quarantined candidates.
 
 0 previously queued links excluded by discovery policy reviewed-host-and-navigation-v2. New discovery is restricted to each source's reviewed destination hosts and excludes obvious roots, navigation and account/comment controls. New hosts and ambiguous routes require explicit source review.
 
@@ -12,118 +12,118 @@ Review `corpus/maintenance/proposals.json` and its bound history in `state.json`
 
 Retirement needs GET-confirmed 404/410 on at least three distinct UTC days spanning 48 hours, with the newest observation within 36 hours. Authentication, throttling, network errors and server errors break the missing streak. Missing bursts quarantine affected host proposals.
 
-Cumulative latest observations: 7033 of 7033 active URLs checked; 5846 reachable, 43 missing, 1144 indeterminate, 0 unchecked. Operational states: 14 retry, 1173 suspect, 0 retirement candidates. 1811 URLs are due now. These are persisted observations, not a current full sweep.
+Cumulative latest observations: 7033 of 7033 active URLs checked; 6921 reachable, 46 missing, 66 indeterminate, 0 unchecked. Operational states: 15 retry, 71 suspect, 26 retirement candidates. 70 URLs are due now. These are persisted observations, not a current full sweep.
 
 ## URLs needing review
 
-Showing 100 of 1187 latest missing or indeterminate results. Full records are in `proposals.json` under `health_summary.issues`. Missing days count the latest consecutive GET-confirmed streak; readiness still requires the full timing policy.
+Showing 100 of 112 latest missing or indeterminate results. Full records are in `proposals.json` under `health_summary.issues`. Missing days count the latest consecutive GET-confirmed streak; readiness still requires the full timing policy.
 
 | URL | Latest UTC observation | State | Failure class | Result | Final URL | Missing days | Proposal |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| http://fastandeasyhacking.com/ | 2026-10-25T14:57:40.255421+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
-| http://info.iet.unipi.it/~luigi/netmap | 2026-10-25T14:57:40.255421+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
-| http://intrigue.io/ | 2026-10-25T14:57:40.255421+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| http://lucideus.com/pdf/stw.pdf | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | timeout | indeterminate / ReadTimeout |  | 0 | await evidence |
-| http://mig.mozilla.org/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| http://suricata-ids.org/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| http://torstatus.blutmagie.de/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| http://w3af.org/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | timeout | indeterminate / ReadTimeout |  | 0 | await evidence |
-| http://www.alienvault.com/open-threat-exchange/dashboard | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | server&#95;error | indeterminate / 503 | https://cybersecurity.att.com/open-threat-exchange/dashboard | 0 | await evidence |
-| http://www.fail2ban.org/wiki/index.php/Main&#95;Page | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/fail2ban/fail2banwiki/index.php/Main&#95;Page | 5 | await evidence |
-| http://www.leakedin.com/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
-| http://www.ntop.org/products/packet-capture/pf&#95;ring/pf&#95;ring-zc-zero-copy | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.ntop.org/products/packet-capture/pf&#95;ring/pf&#95;ring-zc-zero-copy | 5 | await evidence |
-| http://www.ntop.org/products/traffic-analysis/ntop | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.ntop.org/products/traffic-analysis/ntop | 5 | await evidence |
-| http://www.openvas.org/openvas-nvt-feed.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.openvas.org/openvas-nvt-feed.html | 5 | await evidence |
-| http://www.packtpub.com/networking-and-servers/advanced-penetration-testing-highly-secured-environments-ultimate-security-gu | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://www.packtpub.com/networking-and-servers/advanced-penetration-testing-highly-secured-environments-ultimate-security-gu | 0 | await evidence |
-| http://www.pentest-standard.org/ | 2026-10-24T14:34:27.721601+00:00 | RETRY | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
-| http://www.securiteam.com/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://www.fortra.com/product-lines/beyond-security | 0 | await evidence |
-| http://www.securityfocus.com/bid | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | server&#95;error | indeterminate / 500 | https://www.securityfocus.com/bid | 0 | await evidence |
-| http://www.vulnerabilityassessment.co.uk/Penetration%20Test.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | http://www.vulnerabilityassessment.co.uk/Penetration%20Test.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-047008023X.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-047008023X.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0470395362.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0470395362.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0471237124.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0471237124.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0764569597.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0764569597.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0764578014.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0764578014.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118026470.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118026470.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118204123.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118204123.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118608577.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118608577.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-111860864X.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-111860864X.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118662091.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118662091.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118787315.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118787315.html | 5 | await evidence |
-| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118958500.html | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118958500.html | 5 | await evidence |
-| https://aibuilds.net/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | server&#95;error | indeterminate / 530 | https://aibuilds.net/ | 0 | await evidence |
-| https://androidtamer.com/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| https://atcommands.org/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | server&#95;error | indeterminate / 502 | https://atcommands.org/ | 0 | await evidence |
-| https://codisec.com/veles | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| https://cyware.com/community/ctix-feeds | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.cyware.com/community/ctix-feeds | 5 | await evidence |
-| https://digi.ninja/projects/cewl.php | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://digi.ninja/projects/cewl.php | 0 | await evidence |
-| https://eprint.iacr.org/2019/459 | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://eprint.iacr.org/2019/459 | 0 | await evidence |
-| https://eprint.iacr.org/2020/014.pdf | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://eprint.iacr.org/2020/014.pdf | 0 | await evidence |
-| https://eternal-todo.com/tools/peepdf-pdf-analysis-tool | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | server&#95;error | indeterminate / 500 | https://eternal-todo.com/tools/peepdf-pdf-analysis-tool | 0 | await evidence |
-| https://github.com/MisterBianco/BoopSuite | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/MisterBianco/BoopSuite | 5 | await evidence |
-| https://github.com/Mr-Un1k0d3r/UniByAv | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/Mr-Un1k0d3r/UniByAv | 5 | await evidence |
-| https://github.com/bkimminich/juice-shop | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/bkimminich/juice-shop | 5 | await evidence |
-| https://github.com/curiefense/curiefense | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/curiefense/curiefense | 5 | await evidence |
-| https://github.com/dtag-dev-sec/t-pot-autoinstall | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/dtag-dev-sec/t-pot-autoinstall | 5 | await evidence |
-| https://github.com/jery0843/torforge | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/jery0843/torforge | 5 | await evidence |
-| https://github.com/marcinguy/scanmycode-ce | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/marcinguy/scanmycode-ce | 5 | await evidence |
-| https://github.com/rozgo/anevicon | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/rozgo/anevicon | 5 | await evidence |
-| https://github.com/securingsam/krackdetector | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/securingsam/krackdetector | 5 | await evidence |
-| https://hexway.io/hive | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hexway.io/hive | 5 | await evidence |
-| https://hpi-vdb.de/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | connection&#95;error | indeterminate / ConnectionError |  | 0 | await evidence |
-| https://hub.docker.com/r/webgoat/webgoat-8.0 | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hub.docker.com/r/webgoat/webgoat-8.0 | 5 | await evidence |
-| https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 5 | await evidence |
-| https://immunityinc.com/products/debugger | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://immunityinc.com/products/debugger | 5 | await evidence |
-| https://inteltechniques.com/buscador | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://inteltechniques.com/buscador | 5 | await evidence |
-| https://labs.mwrinfosecurity.com/tools/wepwnise | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| https://lolbas-project.github.io/lolbas/Scripts/CL&#95;LoadAssembly | 2026-10-28T17:11:00.710040+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://lolbas-project.github.io/lolbas/Scripts/CL&#95;LoadAssembly/ | 0 | await evidence |
-| https://nostarch.com/xbox.htm | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://nostarch.com/xbox | 0 | await evidence |
-| https://packettotal.com/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| https://proxmark3.com/ | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | tls&#95;error | indeterminate / SSLError |  | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/context-in-security-alert-triage | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/context-in-security-alert-triage | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/cor&#95;profiler-for-persistence | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/cor&#95;profiler-for-persistence | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/credential-access | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/crypters-and-loaders | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/cryptomining-enabled-by-native-windows-tools | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/cryptomining-enabled-by-native-windows-tools | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/cybersecurity-metrics | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/cybersecurity-metrics | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/defense-evasion-and-phishing-emails | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/defense-evasion-and-phishing-emails | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/defense-evasion-why-is-it-so-prominent-how-can-you-detect-it | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/dependabot-configurator | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/dependabot-configurator | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detect-repeat-infections | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detect-repeat-infections | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-all-the-things-with-limited-data | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-all-the-things-with-limited-data | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-and-mitigating-ransomware | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-and-mitigating-ransomware | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-anomalies-with-surveyor | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-anomalies-with-surveyor | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-application-shimming | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-application-shimming | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-attacks-leveraging-the-net-framework | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-attacks-leveraging-the-net-framework | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-credential-access | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-credential-access | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-cve-2015-1130-on-mac-os-x-endpoints | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-cve-2015-1130-on-mac-os-x-endpoints | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-eggshell-surveillance-tool | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-eggshell-surveillance-tool | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-insider-threats-you-dont-need-a-silver-bullet | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-insider-threats-you-dont-need-a-silver-bullet | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-internet-explorer-zero-day | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-msxsl-attacks | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-persistence-techniques | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-post-exploitation-top-questions | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-potentially-unwanted-programs | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-potentially-unwanted-programs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-ransomware | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-ransomware | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-remote-access-trojan | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-remote-access-trojan | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-sharepoint-attacks-via-worker-process-activity | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-sharepoint-attacks-via-worker-process-activity | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-snake-malware | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-targeted-crimeware-within-30-minutes-of-activating-red-canary | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detecting-targeted-crimeware-within-30-minutes-of-activating-red-canary | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detecting-wmi | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detection-engineering-storytelling | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/product-insights/detection-engineering-storytelling | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/detection-profile-silent-periodic-activity | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/detection-profile-silent-periodic-activity | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/ebpf-for-security | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/ebpf-for-security | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/ebpf-malware | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/ebpf-malware | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/email-forwarding-rules | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/email-forwarding-rules | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/email-payroll-diversion-attack | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/email-payroll-diversion-attack | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/entra-id-ai-workflows | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/entra-id-ai-workflows | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/entra-id-ai-workflows-assistive-agents | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/entra-id-ai-workflows-assistive-agents | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/entra-id-ai-workflows-teams | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/entra-id-ai-workflows-teams | 0 | await evidence |
-| https://redcanary.com/blog/threat-detection/entra-id-oauth-attacks | 2026-10-26T17:24:00.806277+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.zscaler.com/blogs/cybersecurity-best-practices/entra-id-oauth-attacks | 0 | await evidence |
+| http://fastandeasyhacking.com/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://info.iet.unipi.it/~luigi/netmap | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://intrigue.io/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://lucideus.com/pdf/stw.pdf | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | timeout | indeterminate / ReadTimeout |  | 0 | await evidence |
+| http://mig.mozilla.org/ | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| http://netbootcamp.org/osinttools | 2026-12-21T20:15:14.446812+00:00 | RETRY | http&#95;missing | missing / 404 | http://www.netbootcamp.org | 1 | await evidence |
+| http://sagan.quadrantsec.com/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://suricata-ids.org/ | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| http://torstatus.blutmagie.de/ | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| http://w3af.org/ | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | timeout | indeterminate / ReadTimeout |  | 0 | await evidence |
+| http://www.aircrack-ng.org/ | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | http://www.aircrack-ng.org/ | 0 | await evidence |
+| http://www.alienvault.com/open-threat-exchange/dashboard | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | server&#95;error | indeterminate / 503 | https://cybersecurity.att.com/open-threat-exchange/dashboard | 0 | await evidence |
+| http://www.amazon.com/Advanced-Persistent-Threat-Hacking-Organization/dp/0071828362 | 2026-12-22T17:59:03.495066+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://www.amazon.com/Advanced-Persistent-Threat-Hacking-Organization/dp/0071828362 | 0 | await evidence |
+| http://www.amazon.com/Black-Hat-Python-Programming-Pentesters/dp/1593275900 | 2026-12-22T17:59:03.495066+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://www.amazon.com/Black-Hat-Python-Programming-Pentesters/dp/1593275900 | 0 | await evidence |
+| http://www.amazon.com/Hacking-Ethical-Hackers-Handbook-Edition/dp/0071832386 | 2026-12-22T17:59:03.495066+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://www.amazon.com/Hacking-Ethical-Hackers-Handbook-Edition/dp/0071832386 | 0 | await evidence |
+| http://www.amazon.com/Penetration-Testing-Procedures-Methodologies-EC-Council/dp/1435483677 | 2026-12-22T17:59:03.495066+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://www.amazon.com/Penetration-Testing-Procedures-Methodologies-EC-Council/dp/1435483677 | 0 | await evidence |
+| http://www.amazon.com/Rtfm-Red-Team-Field-Manual/dp/1494295504 | 2026-12-22T17:59:03.495066+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://www.amazon.com/Rtfm-Red-Team-Field-Manual/dp/1494295504 | 0 | await evidence |
+| http://www.amazon.com/The-Hacker-Playbook-Practical-Penetration/dp/1494932636 | 2026-12-22T17:59:03.495066+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://www.amazon.com/The-Hacker-Playbook-Practical-Penetration/dp/1494932636 | 0 | await evidence |
+| http://www.amazon.com/Unauthorised-Access-Physical-Penetration-Security-ebook/dp/B005DIAPKE | 2026-12-22T17:59:03.495066+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://www.amazon.com/Unauthorised-Access-Physical-Penetration-Security-ebook/dp/B005DIAPKE | 0 | await evidence |
+| http://www.codef00.com/projects | 2026-12-22T17:59:03.495066+00:00 | RETRY | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://www.cuckoosandbox.org/ | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | http://www.cuckoosandbox.org/ | 0 | await evidence |
+| http://www.fail2ban.org/wiki/index.php/Main&#95;Page | 2026-12-21T20:15:14.446812+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/fail2ban/fail2banwiki/index.php/Main&#95;Page | 5 | await evidence |
+| http://www.leakedin.com/ | 2026-12-19T15:54:51.096213+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://www.ntop.org/products/packet-capture/pf&#95;ring/pf&#95;ring-zc-zero-copy | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.ntop.org/products/packet-capture/pf&#95;ring/pf&#95;ring-zc-zero-copy | 5 | await evidence |
+| http://www.ntop.org/products/traffic-analysis/ntop | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.ntop.org/products/traffic-analysis/ntop | 5 | await evidence |
+| http://www.openvas.org/openvas-nvt-feed.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.openvas.org/openvas-nvt-feed.html | 2 | await evidence |
+| http://www.packtpub.com/networking-and-servers/advanced-penetration-testing-highly-secured-environments-ultimate-security-gu | 2026-12-20T16:10:14.872073+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://www.packtpub.com/networking-and-servers/advanced-penetration-testing-highly-secured-environments-ultimate-security-gu | 0 | await evidence |
+| http://www.pentest-standard.org/ | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://www.securityfocus.com/bid | 2026-12-21T20:15:14.446812+00:00 | SUSPECT | timeout | indeterminate / ReadTimeout |  | 0 | await evidence |
+| http://www.vividmachines.com/shellcode/shellcode.html | 2026-12-22T17:59:03.495066+00:00 | RETRY | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://www.vulnerabilityassessment.co.uk/Penetration%20Test.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | http://www.vulnerabilityassessment.co.uk/Penetration%20Test.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-047008023X.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-047008023X.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0470395362.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0470395362.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0471237124.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0471237124.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0764569597.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0764569597.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-0764578014.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-0764578014.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118026470.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118026470.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118204123.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118204123.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118608577.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118608577.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-111860864X.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-111860864X.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118662091.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118662091.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118787315.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118787315.html | 5 | await evidence |
+| http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118958500.html | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.wiley.com/WileyCDA/WileyTitle/productCd-1118958500.html | 5 | await evidence |
+| http://www.xplico.org/ | 2026-12-22T17:59:03.495066+00:00 | RETRY | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| http://xmodulo.com/two-factor-authentication-ssh-login-linux.html | 2026-12-22T17:59:03.495066+00:00 | RETRY | rate&#95;limited | indeterminate / 429 | https://www.xmodulo.com/two-factor-authentication-ssh-login-linux.html | 0 | await evidence |
+| https://administraitor.video/ | 2026-12-21T20:15:14.446812+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| https://aibuilds.net/ | 2026-12-21T20:15:14.446812+00:00 | SUSPECT | server&#95;error | indeterminate / 530 | https://aibuilds.net/ | 0 | await evidence |
+| https://androidtamer.com/ | 2026-12-21T20:15:14.446812+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| https://atcommands.org/ | 2026-12-21T20:15:14.446812+00:00 | SUSPECT | server&#95;error | indeterminate / 502 | https://atcommands.org/ | 0 | await evidence |
+| https://cyware.com/community/ctix-feeds | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.cyware.com/community/ctix-feeds | 5 | await evidence |
+| https://eprint.iacr.org/2020/014.pdf | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://eprint.iacr.org/2020/014.pdf | 0 | await evidence |
+| https://eternal-todo.com/tools/peepdf-pdf-analysis-tool | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | server&#95;error | indeterminate / 500 | https://eternal-todo.com/tools/peepdf-pdf-analysis-tool | 0 | await evidence |
+| https://github.com/MisterBianco/BoopSuite | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/MisterBianco/BoopSuite | 5 | retirement candidate |
+| https://github.com/Mr-Un1k0d3r/UniByAv | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/Mr-Un1k0d3r/UniByAv | 5 | retirement candidate |
+| https://github.com/bkimminich/juice-shop | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/bkimminich/juice-shop | 5 | retirement candidate |
+| https://github.com/bountyyfi/lonkero | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/bountyyfi/lonkero | 2 | await evidence |
+| https://github.com/curiefense/curiefense | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/curiefense/curiefense | 5 | retirement candidate |
+| https://github.com/dtag-dev-sec/t-pot-autoinstall | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/dtag-dev-sec/t-pot-autoinstall | 5 | retirement candidate |
+| https://github.com/jery0843/torforge | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/jery0843/torforge | 5 | retirement candidate |
+| https://github.com/marcinguy/scanmycode-ce | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/marcinguy/scanmycode-ce | 5 | retirement candidate |
+| https://github.com/rozgo/anevicon | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/rozgo/anevicon | 5 | retirement candidate |
+| https://github.com/securingsam/krackdetector | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/securingsam/krackdetector | 5 | retirement candidate |
+| https://hacktricks.wiki/en/network-services-pentesting/49-pentesting-tacacs+.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/network-services-pentesting/49-pentesting-tacacs+.html | 4 | quarantined |
+| https://hacktricks.wiki/en/pentesting-web/content-security-policy-csp-bypass/csp-bypass-self-+-unsafe-inline-with-iframes.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/content-security-policy-csp-bypass/csp-bypass-self-+-unsafe-inline-with-iframes.html | 4 | quarantined |
+| https://hacktricks.wiki/en/pentesting-web/deserialization/php-deserialization-+-autoload-classes.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/deserialization/php-deserialization-+-autoload-classes.html | 4 | quarantined |
+| https://hacktricks.wiki/en/pentesting-web/file-inclusion/lfi2rce-via-compress.zlib-+-php&#95;stream&#95;prefer&#95;studio-+-path-disclosure.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/file-inclusion/lfi2rce-via-compress.zlib-+-php&#95;stream&#95;prefer&#95;studio-+-path-disclosure.html | 4 | quarantined |
+| https://hacktricks.wiki/en/pentesting-web/xs-search/cookie-bomb-+-onerror-xs-leak.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/cookie-bomb-+-onerror-xs-leak.html | 4 | quarantined |
+| https://hacktricks.wiki/en/pentesting-web/xs-search/event-loop-blocking-+-lazy-images.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/event-loop-blocking-+-lazy-images.html | 4 | quarantined |
+| https://hacktricks.wiki/en/pentesting-web/xs-search/performance.now-+-force-heavy-task.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/performance.now-+-force-heavy-task.html | 4 | quarantined |
+| https://hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/sedebug-+-seimpersonate-copy-token.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/sedebug-+-seimpersonate-copy-token.html | 4 | quarantined |
+| https://hexway.io/hive | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hexway.io/hive | 3 | retirement candidate |
+| https://hpi-vdb.de/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | connection&#95;error | indeterminate / ConnectionError |  | 0 | await evidence |
+| https://hub.docker.com/r/webgoat/webgoat-8.0 | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hub.docker.com/r/webgoat/webgoat-8.0 | 5 | retirement candidate |
+| https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 5 | retirement candidate |
+| https://immunityinc.com/products/debugger | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://immunityinc.com/products/debugger | 5 | retirement candidate |
+| https://inteltechniques.com/buscador | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://inteltechniques.com/buscador | 5 | retirement candidate |
+| https://labs.mwrinfosecurity.com/tools/wepwnise | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| https://lolbas-project.github.io/lolbas/Binaries/odbcad32 | 2026-12-19T15:54:51.096213+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://lolbas-project.github.io/lolbas/Binaries/odbcad32 | 0 | await evidence |
+| https://packettotal.com/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| https://parrotlinux.org/ | 2026-12-19T15:54:51.096213+00:00 | RETRY | tls&#95;error | indeterminate / SSLError |  | 0 | await evidence |
+| https://redcanary.com/blog/threat-detection/email-payroll-diversion-attack | 2026-12-23T17:54:39.574621+00:00 | RETRY | timeout | indeterminate / ReadTimeout |  | 0 | await evidence |
+| https://spyse.com/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| https://tails.boum.org/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | tls&#95;error | indeterminate / SSLError |  | 0 | await evidence |
+| https://vuldb.com/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://vuldb.com/ | 0 | await evidence |
+| https://www.alienvault.com/open-threat-exchange/projects | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | server&#95;error | indeterminate / 503 | https://cybersecurity.att.com/open-threat-exchange/projects | 0 | await evidence |
+| https://www.cyberpunk.rs/category/pentest-linux-distros | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | timeout | indeterminate / ConnectTimeout |  | 0 | await evidence |
+| https://www.defcon.org/html/links/book-list.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | connection&#95;error | indeterminate / ConnectionError |  | 0 | await evidence |
+| https://www.dshield.org/reports.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | redirect&#95;error | indeterminate / TooManyRedirects |  | 0 | await evidence |
+| https://www.elevenpaths.com/labstools/foca | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | tls&#95;error | indeterminate / SSLError |  | 0 | await evidence |
+| https://www.enisa.europa.eu/activities/cert/support/incident-handling-automation | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.enisa.europa.eu/activities/cert/support/incident-handling-automation | 0 | await evidence |
+| https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material | 0 | await evidence |
+| https://www.manning.com/books/edge-computing-technology-and-applications | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://www.manning.com/books/edge-computing | 5 | retirement candidate |
+| https://www.nccgroup.trust/us/about-us/newsroom-and-events/blog/2017/march/autochrome | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
+| https://www.offensive-security.com/information-security-training | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://www.offsec.com/information-security-training | 5 | retirement candidate |
+| https://www.sentinelone.com/labs/agents-at-large-tracing-illicit-openai-agent-activity-on-hugging-face | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/agents-at-large-tracing-illicit-openai-agent-activity-on-hugging-face | 0 | await evidence |
+| https://www.sentinelone.com/labs/context-engineering-compaction-agent-memory-for-automated-malware-analysis | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/context-engineering-compaction-agent-memory-for-automated-malware-analysis | 0 | await evidence |
+| https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties | 0 | await evidence |
+| https://www.sentinelone.com/labs/frontier-models-tackle-autonomous-long-horizon-malware-analysis | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/frontier-models-tackle-autonomous-long-horizon-malware-analysis | 0 | await evidence |
+| https://www.sentinelone.com/labs/iran-war-cyber-threat-landscape-a-midyear-assessment-on-what-matters | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/iran-war-cyber-threat-landscape-a-midyear-assessment-on-what-matters | 0 | await evidence |
+| https://www.sentinelone.com/labs/labscon25-replay-breach-alpha-trading-on-cyber-fallout | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/labscon25-replay-breach-alpha-trading-on-cyber-fallout | 0 | await evidence |
 
 ## Discovery queue
 
-Showing 100 of 381 unreviewed discoveries. Full records are in `proposals.json` under `new_unreviewed`.
+Showing 100 of 717 unreviewed discoveries. Full records are in `proposals.json` under `new_unreviewed`.
 
 | URL | Source | Discovered UTC |
 | --- | --- | --- |
@@ -131,6 +131,14 @@ Showing 100 of 381 unreviewed discoveries. Full records are in `proposals.json` 
 | https://0xdf.gitlab.io/2026/10/10/htb-devhub.html | 0xdf-v1 | 2026-10-10T16:14:49.928235+00:00 |
 | https://0xdf.gitlab.io/2026/10/17/htb-eloquia.html | 0xdf-v1 | 2026-10-18T14:35:44.764963+00:00 |
 | https://0xdf.gitlab.io/2026/10/24/htb-checkpoint.html | 0xdf-v1 | 2026-10-25T14:57:40.255421+00:00 |
+| https://0xdf.gitlab.io/2026/10/31/htb-makesense.html | 0xdf-v1 | 2026-10-31T16:06:38.671097+00:00 |
+| https://0xdf.gitlab.io/2026/11/07/htb-garfield.html | 0xdf-v1 | 2026-11-07T16:50:54.567888+00:00 |
+| https://0xdf.gitlab.io/2026/11/14/htb-nimbus.html | 0xdf-v1 | 2026-11-14T17:09:50.263949+00:00 |
+| https://0xdf.gitlab.io/2026/11/21/htb-pingpong.html | 0xdf-v1 | 2026-11-21T17:58:18.575475+00:00 |
+| https://0xdf.gitlab.io/2026/12/05/htb-bedside.html | 0xdf-v1 | 2026-12-05T19:15:35.710764+00:00 |
+| https://0xdf.gitlab.io/2026/12/12/htb-connected.html | 0xdf-v1 | 2026-12-13T02:56:32.972935+00:00 |
+| https://0xdf.gitlab.io/2026/12/19/htb-enigma.html | 0xdf-v1 | 2026-12-19T15:54:51.096213+00:00 |
+| https://0xdf.gitlab.io/cheatsheets/ldap-enum | 0xdf-v1 | 2026-11-24T21:12:43.306595+00:00 |
 | https://arxiv.org/IgnoreMe | strange-guriarxiv-v1 | 2026-10-21T15:58:14.038396+00:00 |
 | https://arxiv.org/submit | strange-guriarxiv-v1 | 2026-10-21T15:58:14.038396+00:00 |
 | https://blog.doyensec.com/2017/03/02/training-burp.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
@@ -219,22 +227,9 @@ Showing 100 of 381 unreviewed discoveries. Full records are in `proposals.json` 
 | https://blog.doyensec.com/2025/02/11/exploitable-iot.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
 | https://blog.doyensec.com/2025/02/27/exploitable-sshd.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
 | https://blog.doyensec.com/2025/03/18/exploitable-gitlab.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2025/03/27/cspt-resources.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2025/05/08/scim-hunting.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2025/08/19/trivial-exploit-on-C-random.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2025/09/02/ksmbd-2.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2025/09/25/yet-another-random-story.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2025/10/08/ksmbd-3.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2025/12/02/inql-v610.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
-| https://blog.doyensec.com/2026/01/22/frida-instrumentation.html | doyensec-archive-v1 | 2026-10-27T16:40:55.546665+00:00 |
 
 ## Source collection issues
 
 | Source | Result |
 | --- | --- |
 | elastic-v1 | ValueError |
-| sector035-v1 | 403 |
-| strange-windytanposts-v1 | 429 |
-| usenix-security24-v1 | 403 |
-| usenix-security25-v1 | 403 |
-| usenix-woot24-v1 | 403 |
