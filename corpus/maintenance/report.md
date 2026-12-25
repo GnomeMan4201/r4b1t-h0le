@@ -1,10 +1,10 @@
 # Daily corpus maintenance
 
-Generated: 2026-12-24T17:45:51.466616+00:00
+Generated: 2026-12-25T17:47:44.119290+00:00
 
-Checked 1000 of 7033 active URLs: 1000 reachable, 0 missing, 0 indeterminate; 66 redirected.
+Checked 1000 of 7033 active URLs: 999 reachable, 0 missing, 1 indeterminate; 20 redirected.
 
-717 unreviewed discoveries; 18 retirement candidates; 8 quarantined candidates.
+721 unreviewed discoveries; 0 retirement candidates; 0 quarantined candidates.
 
 0 previously queued links excluded by discovery policy reviewed-host-and-navigation-v2. New discovery is restricted to each source's reviewed destination hosts and excludes obvious roots, navigation and account/comment controls. New hosts and ambiguous routes require explicit source review.
 
@@ -12,11 +12,11 @@ Review `corpus/maintenance/proposals.json` and its bound history in `state.json`
 
 Retirement needs GET-confirmed 404/410 on at least three distinct UTC days spanning 48 hours, with the newest observation within 36 hours. Authentication, throttling, network errors and server errors break the missing streak. Missing bursts quarantine affected host proposals.
 
-Cumulative latest observations: 7033 of 7033 active URLs checked; 6921 reachable, 46 missing, 66 indeterminate, 0 unchecked. Operational states: 15 retry, 71 suspect, 26 retirement candidates. 70 URLs are due now. These are persisted observations, not a current full sweep.
+Cumulative latest observations: 7033 of 7033 active URLs checked; 6920 reachable, 46 missing, 67 indeterminate, 0 unchecked. Operational states: 16 retry, 97 suspect, 0 retirement candidates. 108 URLs are due now. These are persisted observations, not a current full sweep.
 
 ## URLs needing review
 
-Showing 100 of 112 latest missing or indeterminate results. Full records are in `proposals.json` under `health_summary.issues`. Missing days count the latest consecutive GET-confirmed streak; readiness still requires the full timing policy.
+Showing 100 of 113 latest missing or indeterminate results. Full records are in `proposals.json` under `health_summary.issues`. Missing days count the latest consecutive GET-confirmed streak; readiness still requires the full timing policy.
 
 | URL | Latest UTC observation | State | Failure class | Result | Final URL | Missing days | Proposal |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -72,30 +72,31 @@ Showing 100 of 112 latest missing or indeterminate results. Full records are in 
 | https://cyware.com/community/ctix-feeds | 2026-12-22T17:59:03.495066+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.cyware.com/community/ctix-feeds | 5 | await evidence |
 | https://eprint.iacr.org/2020/014.pdf | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | access&#95;control | indeterminate / 403 | https://eprint.iacr.org/2020/014.pdf | 0 | await evidence |
 | https://eternal-todo.com/tools/peepdf-pdf-analysis-tool | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | server&#95;error | indeterminate / 500 | https://eternal-todo.com/tools/peepdf-pdf-analysis-tool | 0 | await evidence |
-| https://github.com/MisterBianco/BoopSuite | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/MisterBianco/BoopSuite | 5 | retirement candidate |
-| https://github.com/Mr-Un1k0d3r/UniByAv | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/Mr-Un1k0d3r/UniByAv | 5 | retirement candidate |
-| https://github.com/bkimminich/juice-shop | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/bkimminich/juice-shop | 5 | retirement candidate |
+| https://github.com/MisterBianco/BoopSuite | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/MisterBianco/BoopSuite | 5 | await evidence |
+| https://github.com/Mr-Un1k0d3r/UniByAv | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/Mr-Un1k0d3r/UniByAv | 5 | await evidence |
+| https://github.com/bkimminich/juice-shop | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/bkimminich/juice-shop | 5 | await evidence |
 | https://github.com/bountyyfi/lonkero | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/bountyyfi/lonkero | 2 | await evidence |
-| https://github.com/curiefense/curiefense | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/curiefense/curiefense | 5 | retirement candidate |
-| https://github.com/dtag-dev-sec/t-pot-autoinstall | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/dtag-dev-sec/t-pot-autoinstall | 5 | retirement candidate |
-| https://github.com/jery0843/torforge | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/jery0843/torforge | 5 | retirement candidate |
-| https://github.com/marcinguy/scanmycode-ce | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/marcinguy/scanmycode-ce | 5 | retirement candidate |
-| https://github.com/rozgo/anevicon | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/rozgo/anevicon | 5 | retirement candidate |
-| https://github.com/securingsam/krackdetector | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://github.com/securingsam/krackdetector | 5 | retirement candidate |
-| https://hacktricks.wiki/en/network-services-pentesting/49-pentesting-tacacs+.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/network-services-pentesting/49-pentesting-tacacs+.html | 4 | quarantined |
-| https://hacktricks.wiki/en/pentesting-web/content-security-policy-csp-bypass/csp-bypass-self-+-unsafe-inline-with-iframes.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/content-security-policy-csp-bypass/csp-bypass-self-+-unsafe-inline-with-iframes.html | 4 | quarantined |
-| https://hacktricks.wiki/en/pentesting-web/deserialization/php-deserialization-+-autoload-classes.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/deserialization/php-deserialization-+-autoload-classes.html | 4 | quarantined |
-| https://hacktricks.wiki/en/pentesting-web/file-inclusion/lfi2rce-via-compress.zlib-+-php&#95;stream&#95;prefer&#95;studio-+-path-disclosure.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/file-inclusion/lfi2rce-via-compress.zlib-+-php&#95;stream&#95;prefer&#95;studio-+-path-disclosure.html | 4 | quarantined |
-| https://hacktricks.wiki/en/pentesting-web/xs-search/cookie-bomb-+-onerror-xs-leak.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/cookie-bomb-+-onerror-xs-leak.html | 4 | quarantined |
-| https://hacktricks.wiki/en/pentesting-web/xs-search/event-loop-blocking-+-lazy-images.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/event-loop-blocking-+-lazy-images.html | 4 | quarantined |
-| https://hacktricks.wiki/en/pentesting-web/xs-search/performance.now-+-force-heavy-task.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/performance.now-+-force-heavy-task.html | 4 | quarantined |
-| https://hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/sedebug-+-seimpersonate-copy-token.html | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/sedebug-+-seimpersonate-copy-token.html | 4 | quarantined |
-| https://hexway.io/hive | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hexway.io/hive | 3 | retirement candidate |
+| https://github.com/curiefense/curiefense | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/curiefense/curiefense | 5 | await evidence |
+| https://github.com/dtag-dev-sec/t-pot-autoinstall | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/dtag-dev-sec/t-pot-autoinstall | 5 | await evidence |
+| https://github.com/jery0843/torforge | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/jery0843/torforge | 5 | await evidence |
+| https://github.com/marcinguy/scanmycode-ce | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/marcinguy/scanmycode-ce | 5 | await evidence |
+| https://github.com/rozgo/anevicon | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/rozgo/anevicon | 5 | await evidence |
+| https://github.com/securingsam/krackdetector | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://github.com/securingsam/krackdetector | 5 | await evidence |
+| https://gtfobins.org/gtfobins/php | 2026-12-25T17:47:44.119290+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://gtfobins.org/gtfobins/php/ | 0 | await evidence |
+| https://hacktricks.wiki/en/network-services-pentesting/49-pentesting-tacacs+.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/network-services-pentesting/49-pentesting-tacacs+.html | 4 | await evidence |
+| https://hacktricks.wiki/en/pentesting-web/content-security-policy-csp-bypass/csp-bypass-self-+-unsafe-inline-with-iframes.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/content-security-policy-csp-bypass/csp-bypass-self-+-unsafe-inline-with-iframes.html | 4 | await evidence |
+| https://hacktricks.wiki/en/pentesting-web/deserialization/php-deserialization-+-autoload-classes.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/deserialization/php-deserialization-+-autoload-classes.html | 4 | await evidence |
+| https://hacktricks.wiki/en/pentesting-web/file-inclusion/lfi2rce-via-compress.zlib-+-php&#95;stream&#95;prefer&#95;studio-+-path-disclosure.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/file-inclusion/lfi2rce-via-compress.zlib-+-php&#95;stream&#95;prefer&#95;studio-+-path-disclosure.html | 4 | await evidence |
+| https://hacktricks.wiki/en/pentesting-web/xs-search/cookie-bomb-+-onerror-xs-leak.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/cookie-bomb-+-onerror-xs-leak.html | 4 | await evidence |
+| https://hacktricks.wiki/en/pentesting-web/xs-search/event-loop-blocking-+-lazy-images.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/event-loop-blocking-+-lazy-images.html | 4 | await evidence |
+| https://hacktricks.wiki/en/pentesting-web/xs-search/performance.now-+-force-heavy-task.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/pentesting-web/xs-search/performance.now-+-force-heavy-task.html | 4 | await evidence |
+| https://hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/sedebug-+-seimpersonate-copy-token.html | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/sedebug-+-seimpersonate-copy-token.html | 4 | await evidence |
+| https://hexway.io/hive | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hexway.io/hive | 3 | await evidence |
 | https://hpi-vdb.de/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | connection&#95;error | indeterminate / ConnectionError |  | 0 | await evidence |
-| https://hub.docker.com/r/webgoat/webgoat-8.0 | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hub.docker.com/r/webgoat/webgoat-8.0 | 5 | retirement candidate |
-| https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 5 | retirement candidate |
-| https://immunityinc.com/products/debugger | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://immunityinc.com/products/debugger | 5 | retirement candidate |
-| https://inteltechniques.com/buscador | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://inteltechniques.com/buscador | 5 | retirement candidate |
+| https://hub.docker.com/r/webgoat/webgoat-8.0 | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hub.docker.com/r/webgoat/webgoat-8.0 | 5 | await evidence |
+| https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://hub.docker.com/r/wpscanteam/vulnerablewordpress | 5 | await evidence |
+| https://immunityinc.com/products/debugger | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://immunityinc.com/products/debugger | 5 | await evidence |
+| https://inteltechniques.com/buscador | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://inteltechniques.com/buscador | 5 | await evidence |
 | https://labs.mwrinfosecurity.com/tools/wepwnise | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
 | https://lolbas-project.github.io/lolbas/Binaries/odbcad32 | 2026-12-19T15:54:51.096213+00:00 | RETRY | server&#95;error | indeterminate / 503 | https://lolbas-project.github.io/lolbas/Binaries/odbcad32 | 0 | await evidence |
 | https://packettotal.com/ | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
@@ -111,19 +112,18 @@ Showing 100 of 112 latest missing or indeterminate results. Full records are in 
 | https://www.elevenpaths.com/labstools/foca | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | tls&#95;error | indeterminate / SSLError |  | 0 | await evidence |
 | https://www.enisa.europa.eu/activities/cert/support/incident-handling-automation | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.enisa.europa.eu/activities/cert/support/incident-handling-automation | 0 | await evidence |
 | https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material | 0 | await evidence |
-| https://www.manning.com/books/edge-computing-technology-and-applications | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://www.manning.com/books/edge-computing | 5 | retirement candidate |
+| https://www.manning.com/books/edge-computing-technology-and-applications | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.manning.com/books/edge-computing | 5 | await evidence |
 | https://www.nccgroup.trust/us/about-us/newsroom-and-events/blog/2017/march/autochrome | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | target&#95;guard&#95;or&#95;dns | indeterminate / TargetGuardError |  | 0 | await evidence |
-| https://www.offensive-security.com/information-security-training | 2026-12-23T17:54:39.574621+00:00 | RETIRE&#95;CANDIDATE | http&#95;missing | missing / 404 | https://www.offsec.com/information-security-training | 5 | retirement candidate |
+| https://www.offensive-security.com/information-security-training | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | http&#95;missing | missing / 404 | https://www.offsec.com/information-security-training | 5 | await evidence |
 | https://www.sentinelone.com/labs/agents-at-large-tracing-illicit-openai-agent-activity-on-hugging-face | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/agents-at-large-tracing-illicit-openai-agent-activity-on-hugging-face | 0 | await evidence |
 | https://www.sentinelone.com/labs/context-engineering-compaction-agent-memory-for-automated-malware-analysis | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/context-engineering-compaction-agent-memory-for-automated-malware-analysis | 0 | await evidence |
 | https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties | 0 | await evidence |
 | https://www.sentinelone.com/labs/frontier-models-tackle-autonomous-long-horizon-malware-analysis | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/frontier-models-tackle-autonomous-long-horizon-malware-analysis | 0 | await evidence |
 | https://www.sentinelone.com/labs/iran-war-cyber-threat-landscape-a-midyear-assessment-on-what-matters | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/iran-war-cyber-threat-landscape-a-midyear-assessment-on-what-matters | 0 | await evidence |
-| https://www.sentinelone.com/labs/labscon25-replay-breach-alpha-trading-on-cyber-fallout | 2026-12-23T17:54:39.574621+00:00 | SUSPECT | rate&#95;limited | indeterminate / 429 | https://www.sentinelone.com/labs/labscon25-replay-breach-alpha-trading-on-cyber-fallout | 0 | await evidence |
 
 ## Discovery queue
 
-Showing 100 of 717 unreviewed discoveries. Full records are in `proposals.json` under `new_unreviewed`.
+Showing 100 of 721 unreviewed discoveries. Full records are in `proposals.json` under `new_unreviewed`.
 
 | URL | Source | Discovered UTC |
 | --- | --- | --- |
@@ -233,3 +233,6 @@ Showing 100 of 717 unreviewed discoveries. Full records are in `proposals.json` 
 | Source | Result |
 | --- | --- |
 | elastic-v1 | ValueError |
+| hexacorn-v1 | ConnectTimeout |
+| strange-pwnadventure-v1 | 429 |
+| strange-windytanposts-v1 | 429 |
